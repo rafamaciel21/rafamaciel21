@@ -58,13 +58,40 @@ I also have solid experience in **database administration and performance tuning
 
 ---
 
-## 📈 GitHub Stats
+<br/>
+<br/>
 
-![Rafael's GitHub stats](https://github-readme-stats.vercel.app/api?username=rafamaciel21&show_icons=true&theme=tokyonight)
+### 📈 GitHub Stats
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rafamaciel21&layout=compact&theme=tokyonight)
+<p>
+    <img
+        align="left"
+        alt="GitHub stats"
+        heigth="200"
+        style="padding-rigth: 10px;"
+        src="https://github-readme-stats.vercel.app/api?username=rafamaciel21&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en"
+    />
+    <br/>
+<img
+        align="left"
+        alt="GitHub stats"
+        heigth="200"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafamaciel21&layout=compact&theme=tokyonight&custom_title=Technology&langs_count=9"
+/>
+    
+</p>
 
----
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+
 
 ## 🎯 Current Focus
 
@@ -83,8 +110,7 @@ I also have solid experience in **database administration and performance tuning
 
 ## 📫 Contact
 
-- GitHub: https://github.com/rafamaciel21  
-- LinkedIn: https://www.linkedin.com/in/rafaelmacieldb  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Maciel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelmacieldb)
 
 ---
 
@@ -95,3 +121,4 @@ I enjoy turning complex and messy data into scalable, reliable, and production-r
 ---
 
 ⭐ Feel free to explore my repositories and connect with me!
+</p>
