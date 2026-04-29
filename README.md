@@ -7,7 +7,7 @@ Data Pipelines | ETL/ELT | Python | SQL | AWS | Observability`**
 
 ## 🚀 About Me
 
-I’m a Data Engineer and Database Administrator with strong experience in **data pipelines, ETL/ELT processes, and data platform optimization** across relational and NoSQL environments.
+I’m a Data Analyst and Database Administrator with strong experience in **data pipelines, ETL/ELT processes, and data platform optimization** across relational and NoSQL environments.
 
 I specialize in designing and building **scalable, reliable, and high-performance data pipelines** using Python and modern data tools. My work focuses on **data ingestion, transformation, orchestration, and observability**, ensuring data quality and consistency across the entire lifecycle.
 
@@ -39,22 +39,22 @@ I also have solid experience in **database administration and performance tuning
 
 ### ☁️ Cloud & Tools
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![AWS Glue](https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
 
 ## 📂 Featured Projects
+
+### 🗄️ Data Pipeline Optimization
+- Refactoring large SQL scripts (2000+ lines)
+- Performance tuning and query optimization
+- Data validation and consistency improvements
+
 
 ### 🧠 Image Classification (Child vs Adult)
 - Built using **TensorFlow + Keras**
 - Image dataset from Kaggle
 - Focus on preprocessing and classification accuracy
 
-### 🗄️ Data Pipeline Optimization
-- Refactoring large SQL scripts (2000+ lines)
-- Performance tuning and query optimization
-- Data validation and consistency improvements
 
 ---
 
